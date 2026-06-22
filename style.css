@@ -1,0 +1,73 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(to bottom,#000428,#004e92);
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    color:#ddd;
+}
+
+.solar-system{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+}
+
+.planet{
+    width:150px;
+    text-align:center;
+    cursor:pointer;
+    transition:transform .3s;
+}
+
+.planet:hover{
+    transform:scale(1.1);
+}
+
+.planet img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:50%;
+    border:3px solid white;
+}
+
+.planet span{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+#info{
+    width:80%;
+    margin:30px auto;
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+#info h2{
+    margin-bottom:15px;
+    color:#ffd700;
+}
