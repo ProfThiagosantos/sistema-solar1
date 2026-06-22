@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Solar Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌌 Sistema Solar Interativo</h1>
+    <p>Explore os planetas do nosso sistema solar</p>
+</header>
+
+<section class="solar-system">
+
+    <div class="planet" onclick="mostrarInfo('sol')">
+        <img src="images/sol.jpg" alt="Sol">
+        <span>Sol</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('mercurio')">
+        <img src="images/mercurio.jpg" alt="Mercúrio">
+        <span>Mercúrio</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('venus')">
+        <img src="images/venus.jpg" alt="Vênus">
+        <span>Vênus</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('terra')">
+        <img src="images/terra.jpg" alt="Terra">
+        <span>Terra</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('marte')">
+        <img src="images/marte.jpg" alt="Marte">
+        <span>Marte</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('jupiter')">
+        <img src="images/jupiter.jpg" alt="Júpiter">
+        <span>Júpiter</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('saturno')">
+        <img src="images/saturno.jpg" alt="Saturno">
+        <span>Saturno</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('urano')">
+        <img src="images/urano.jpg" alt="Urano">
+        <span>Urano</span>
+    </div>
+
+    <div class="planet" onclick="mostrarInfo('netuno')">
+        <img src="images/netuno.jpg" alt="Netuno">
+        <span>Netuno</span>
+    </div>
+
+</section>
+
+<section id="info">
+    <h2>Selecione um planeta</h2>
+    <p>Clique em uma imagem para visualizar informações.</p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
